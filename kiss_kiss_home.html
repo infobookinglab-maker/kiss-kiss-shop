@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiss Kiss Shop</title>
+
+<style>
+body{margin:0;font-family:Arial;background:#fff;color:#111;}
+.topbar{background:#000;color:#fff;text-align:center;padding:8px;font-size:13px;}
+
+header{
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 40px;border-bottom:1px solid #eee;
+}
+.logo{font-weight:900;font-size:22px;color:#2ea3db;}
+nav a{margin:0 15px;font-weight:600;font-size:14px;}
+
+.hero{
+position:relative;
+height:80vh;
+display:flex;
+align-items:center;
+padding:40px;
+color:#fff;
+}
+.hero img{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+top:0;left:0;
+z-index:0;
+}
+.hero-overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+top:0;left:0;
+}
+.hero-content{
+position:relative;
+z-index:2;
+max-width:600px;
+}
+.hero h1{font-size:56px;}
+.hero p{font-size:18px;margin:20px 0;}
+
+.btn{
+background:#2ea3db;color:#fff;padding:14px 28px;
+font-weight:bold;border-radius:5px;display:inline-block;
+margin-right:10px;
+}
+
+section{padding:60px 40px;}
+h2{text-align:center;margin-bottom:40px;}
+
+.grid{display:grid;gap:30px;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+
+.card{text-align:center;}
+.card img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+.feature{
+display:flex;
+align-items:center;
+gap:40px;
+}
+.feature img{width:50%;}
+.feature-text{flex:1;}
+
+.newsletter{
+background:#2ea3db;color:#fff;text-align:center;padding:60px;
+}
+
+footer{
+background:#000;color:#fff;padding:40px;text-align:center;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="topbar">
+Limited Edition 50th Anniversary · Spedizione gratuita oltre 79€
+</div>
+
+<header>
+<div class="logo">KISS KISS</div>
+<nav>
+<a>Home</a>
+<a>Anniversary</a>
+<a>Collezioni</a>
+<a>Abbigliamento</a>
+<a>Accessori</a>
+</nav>
+</header>
+
+<section class="hero">
+<img src="hero-felpe.jpg">
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+<h1>50 anni di Kiss Kiss</h1>
+<p>La radio che ascolti. Lo stile che indossi.</p>
+<a class="btn">Scopri la collezione</a>
+</div>
+</section>
+
+<section class="feature">
+<img src="bomber.jpg">
+<div class="feature-text">
+<h2>Il pezzo iconico</h2>
+<p>Bomber College 50th Anniversary.</p>
+<a class="btn">Scopri il bomber</a>
+</div>
+</section>
+
+<section>
+<h2>I più amati</h2>
+
+<div class="grid grid-3">
+
+<div class="card">
+<img src="felpe.jpg">
+<h3>Felpa 50th Anniversary</h3>
+<a class="btn">SCOPRI</a>
+</div>
+
+<div class="card">
+<img src="tshirt.jpg">
+<h3>T-Shirt 50th Anniversary</h3>
+<a class="btn">SCOPRI</a>
+</div>
+
+<div class="card">
+<img src="sciarpa.jpg">
+<h3>Sciarpa Jacquard</h3>
+<a class="btn">SCOPRI</a>
+</div>
+
+<div class="card">
+<img src="cappellini.jpg">
+<h3>Cappellini 50th</h3>
+<a class="btn">SCOPRI</a>
+</div>
+
+<div class="card">
+<img src="shopper.jpg">
+<h3>Shopper Premium</h3>
+<a class="btn">SCOPRI</a>
+</div>
+
+<div class="card">
+<img src="bomber-blu.jpg">
+<h3>KK since '76</h3>
+<a class="btn">SCOPRI</a>
+</div>
+
+</div>
+</section>
+
+<section class="newsletter">
+<h2>Good Vibes Club</h2>
+<p>Accesso anticipato a collezioni e promo</p>
+<input placeholder="Email" style="padding:12px;">
+<br><br>
+<a class="btn">Iscriviti</a>
+</section>
+
+<footer>
+<p>© Kiss Kiss Shop</p>
+<p>50 anni di musica e good vibes</p>
+</footer>
+
+</body>
+</html>
